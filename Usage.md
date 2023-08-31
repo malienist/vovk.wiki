@@ -1,3 +1,5 @@
+https://youtu.be/kyJS1rNzJAc
+
 # In order to use Vovk, follow these simple steps below
 **Download** the latest release from Github - [Vovk Releases](https://github.com/malienist/vovk/releases)
 
@@ -9,5 +11,4 @@ These are the two files that you need:
 1. vovk.dll
 2. VovkRuleCreate.exe
 
-Copy both of these files to:
-
+Copy both of these files to the debugger extensions folder. 
