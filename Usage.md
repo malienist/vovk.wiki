@@ -35,7 +35,7 @@ This command will execute the malware, break at every new module load and grab t
 
 A new file vovk-mem.dmp will be created in the c drive. This is the file that contains the dump.
 
-Run the vovk.exe file from the same directory as the dmp file and you’ll get a new file that is your YARA Ruleset.
+Run the **VovkRuleCreate.exe** file from the same directory as the dmp file and you’ll get a new file that is your YARA Ruleset.
 
 You can change the defaults in the code that is available on Github here: https://github.com/malienist/vovk
 
